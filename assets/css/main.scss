@@ -182,3 +182,35 @@ body {
   font-style: italic;
   line-height: 1.4;
 }
+
+.source-preview {
+  position: relative;
+  color: #8b1a1a;
+  text-decoration: underline dotted;
+  cursor: help;
+}
+
+.preview-popup::after {
+content: "";
+position: absolute;
+top: 100%;
+left: 50%;
+transform: translateX(-50%);
+border: 8px solid transparent;
+border-top-color: #ccc;
+}
+
+.source-preview:hover .preview-popup {
+  visibility: visible;
+  opacity: 1;
+}
+
+.suggested-source {
+  max-width: 1100px;
+  margin: 60px auto 40px;
+  padding: 0 24px;
+}
+
+.suggested-source h2 {
+  margin-bottom: 12px;
+}
